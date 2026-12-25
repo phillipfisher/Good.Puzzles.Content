@@ -1,0 +1,2 @@
+# Content authoring
+Use AGENTS.md and README.md. Read the game repo's confirmed product rules. Do not implement puzzle engines in this repo or pre-render each jigsaw piece. Use stable IDs, complete author manifests, deterministic packager and validator, and exact content pins in app. Do not replace any existing package bytes or silently modify past catalog revisions. Validate before direct main publishing if owner authorizes.

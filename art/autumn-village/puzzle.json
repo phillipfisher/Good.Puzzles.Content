@@ -1,0 +1,18 @@
+{
+  "altText": "An autumn mountain village with cottages, colorful trees, a stone bridge and stream.",
+  "category": "Nature",
+  "id": "autumn-village",
+  "source": {
+    "created": "2026-12-24",
+    "description": "ChatGPT ImageGen; Cozy autumn mountain village, cottages, bridge over sparkling stream and ducks.",
+    "kind": "original-generated"
+  },
+  "tags": [
+    "autumn",
+    "mountains",
+    "village",
+    "stream"
+  ],
+  "title": "Autumn Village",
+  "version": "1.0.0"
+}

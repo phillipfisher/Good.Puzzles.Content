@@ -1,0 +1,18 @@
+{
+  "altText": "A bright yellow duck on a blue pond, with a pink water lily and green reeds.",
+  "category": "Animals",
+  "id": "happy-duck",
+  "source": {
+    "created": "2026-12-24",
+    "description": "ChatGPT ImageGen; Simple cheerful flat storybook yellow duck, blue pond, pink lily, green reeds and sun.",
+    "kind": "original-generated"
+  },
+  "tags": [
+    "duck",
+    "pond",
+    "beginner",
+    "flower"
+  ],
+  "title": "Happy Duck",
+  "version": "1.0.0"
+}

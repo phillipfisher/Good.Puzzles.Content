@@ -1,0 +1,18 @@
+{
+  "altText": "A sea turtle swims above a colorful coral reef among tropical fish.",
+  "category": "Animals",
+  "id": "coral-reef",
+  "source": {
+    "created": "2026-12-24",
+    "description": "ChatGPT ImageGen; Colorful underwater storybook coral reef with curious sea turtle, tropical fish and coral.",
+    "kind": "original-generated"
+  },
+  "tags": [
+    "ocean",
+    "turtle",
+    "fish",
+    "coral"
+  ],
+  "title": "Coral Reef",
+  "version": "1.0.0"
+}

@@ -1,0 +1,18 @@
+{
+  "altText": "A red barn, black-and-white cow, apple tree, sunflowers and a winding country path.",
+  "category": "Animals",
+  "id": "sunflower-farm",
+  "source": {
+    "created": "2026-12-24",
+    "description": "ChatGPT ImageGen; Cozy pastoral storybook painting of red barn, cow, rolling green hills and sunflowers.",
+    "kind": "original-generated"
+  },
+  "tags": [
+    "farm",
+    "cow",
+    "flowers",
+    "countryside"
+  ],
+  "title": "Sunflower Farm",
+  "version": "1.0.0"
+}

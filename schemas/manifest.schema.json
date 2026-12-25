@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "altText": {
+      "maxLength": 240,
+      "minLength": 1,
+      "type": "string"
+    },
+    "category": {
+      "maxLength": 40,
+      "minLength": 1,
+      "type": "string"
+    },
+    "height": {
+      "maximum": 2048,
+      "minimum": 512,
+      "type": "integer"
+    },
+    "id": {
+      "maxLength": 64,
+      "minLength": 2,
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "type": "string"
+    },
+    "imageSha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "modes": {
+      "const": [
+        "sliding-picture",
+        "jigsaw"
+      ]
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "source": {
+      "additionalProperties": false,
+      "properties": {
+        "created": {
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "type": "string"
+        },
+        "description": {
+          "maxLength": 500,
+          "minLength": 1,
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "original-generated",
+            "original-authored",
+            "public-domain"
+          ]
+        }
+      },
+      "required": [
+        "kind",
+        "created",
+        "description"
+      ],
+      "type": "object"
+    },
+    "tags": {
+      "items": {
+        "maxLength": 32,
+        "minLength": 1,
+        "type": "string"
+      },
+      "maxItems": 12,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "thumbnailSha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "title": {
+      "maxLength": 80,
+      "minLength": 1,
+      "type": "string"
+    },
+    "version": {
+      "pattern": "^(?!0\\.0\\.0$)(0|[1-9][0-9]{0,5})\\.(0|[1-9][0-9]{0,5})\\.(0|[1-9][0-9]{0,5})$",
+      "type": "string"
+    },
+    "width": {
+      "maximum": 2048,
+      "minimum": 512,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "version",
+    "title",
+    "altText",
+    "category",
+    "tags",
+    "modes",
+    "width",
+    "height",
+    "imageSha256",
+    "thumbnailSha256",
+    "source"
+  ],
+  "type": "object"
+}

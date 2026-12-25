@@ -1,0 +1,18 @@
+{
+  "altText": "A colorful red steam train crosses a yellow stone bridge over a river in the mountains.",
+  "category": "Vehicles",
+  "id": "country-railway",
+  "source": {
+    "created": "2026-12-24",
+    "description": "ChatGPT ImageGen; Friendly little red steam train on yellow bridge, river, purple mountains and wildflowers.",
+    "kind": "original-generated"
+  },
+  "tags": [
+    "train",
+    "bridge",
+    "river",
+    "mountains"
+  ],
+  "title": "Country Railway",
+  "version": "1.0.0"
+}

@@ -1,0 +1,18 @@
+{
+  "altText": "A playful orange kitten in a blue toy wagon among flowers and a red ball.",
+  "category": "Animals",
+  "id": "kitten-wagon",
+  "source": {
+    "created": "2026-12-24",
+    "description": "ChatGPT ImageGen; Simple original orange kitten in blue toy wagon, red ball, butterfly and colorful flowers.",
+    "kind": "original-generated"
+  },
+  "tags": [
+    "kitten",
+    "wagon",
+    "beginner",
+    "flowers"
+  ],
+  "title": "Kitten Wagon",
+  "version": "1.0.0"
+}
